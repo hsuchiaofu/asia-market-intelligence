@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-11-22T11:10:30+08:00",
-  "week_start": "2026-11-23",
-  "week_end": "2026-11-29",
+  "updated_at": "2026-11-29T10:40:33+08:00",
+  "week_start": "2026-11-30",
+  "week_end": "2026-12-06",
   "days": [
     {
-      "date": "2026-11-23",
-      "label": "Mon (11/23)",
-      "event": "歐美11月製造業／服務業PMI初值"
+      "date": "2026-11-30",
+      "label": "Mon (11/30)",
+      "event": "中國11月官方製造業／非製造業PMI"
     },
     {
-      "date": "2026-11-24",
-      "label": "Tue (11/24)",
-      "event": "日本11月製造業PMI初值；美國11月消費者信心；Agilent 財報"
+      "date": "2026-12-01",
+      "label": "Tue (12/1)",
+      "event": "美國11月ISM製造業PMI、10月JOLTS職位空缺；NIO 財報"
     },
     {
-      "date": "2026-11-25",
-      "label": "Wed (11/25)",
-      "event": "美國Q3 GDP修正值、10月PCE（含核心PCE）、耐久財訂單；Dell Technologies / HPQ / Li Auto 財報"
+      "date": "2026-12-02",
+      "label": "Wed (12/2)",
+      "event": "韓國11月CPI；澳洲Q3 GDP；Marvell 財報"
     },
     {
-      "date": "2026-11-26",
-      "label": "Thu (11/26)",
-      "event": "韓國央行利率決議；美國感恩節休市"
+      "date": "2026-12-03",
+      "label": "Thu (12/3)",
+      "event": "美國11月ISM服務業PMI"
     },
     {
-      "date": "2026-11-27",
-      "label": "Fri (11/27)",
-      "event": "日本11月東京CPI；美國10月先行商品貿易收支"
+      "date": "2026-12-04",
+      "label": "Fri (12/4)",
+      "event": "美國11月非農就業、失業率；美國12月密西根大學消費者信心初值"
     },
     {
-      "date": "2026-11-28",
-      "label": "Sat (11/28)",
+      "date": "2026-12-05",
+      "label": "Sat (12/5)",
       "event": "No major scheduled events."
     },
     {
-      "date": "2026-11-29",
-      "label": "Sun (11/29)",
+      "date": "2026-12-06",
+      "label": "Sun (12/6)",
       "event": "No major scheduled events."
     }
   ]
