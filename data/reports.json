@@ -1,5 +1,17 @@
 [
   {
+    "id": "morning-2026-11-30",
+    "type": "morning",
+    "title": "全球新聞晨報｜能源決策延後與AI合規考驗｜2026-11-30",
+    "date": "2026-11-30",
+    "summary": "OPEC+延後2027年產量決策，NVIDIA出口合規與台灣核能政策成為AI供應鏈新焦點；全球股市最新正式收盤仍為11月27日。晨報區分週末新消息、已收盤行情及尚未開盤的市場。",
+    "file": "reports/morning/2026-11-30.html",
+    "updated": "2026-11-30T08:45:29+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "morning-2026-11-29",
     "type": "morning",
     "title": "全球新聞晨報｜週末政策與能源風險接棒AI反彈｜2026-11-29",
