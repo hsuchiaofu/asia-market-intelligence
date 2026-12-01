@@ -1,5 +1,17 @@
 [
   {
+    "id": "morning-2026-12-01",
+    "type": "morning",
+    "title": "全球新聞晨報｜AI儲存鏈續彈與利率分化｜2026-12-01",
+    "date": "2026-12-01",
+    "summary": "11月30日美股由記憶體與儲存鏈帶動，亞洲台韓急升、歐股近持平；NVIDIA擴大出口合規，Anthropic延後模型預訓練。美元及短債殖利率上升，油金回落，市場等待美國就業與央行訊號。",
+    "file": "reports/morning/2026-12-01.html",
+    "updated": "2026-12-01T08:33:44+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "asia-close-2026-11-30",
     "type": "asia-close",
     "title": "亞洲收盤報｜AI硬體延續修復，台韓急升、日中科技接棒｜2026-11-30",
