@@ -1,5 +1,17 @@
 [
   {
+    "id": "morning-2026-12-02",
+    "type": "morning",
+    "title": "全球新聞晨報｜AI推論競逐與油債雙升｜2026-12-02",
+    "date": "2026-12-02",
+    "summary": "12月1日美股AI反彈、歐洲週期股上漲，台韓續強而港中回落；NVIDIA與Cerebras合作推論，AWS推出新模型。美國製造業與職缺數據穩健，油價及美債殖利率上升，科技估值仍受考驗。",
+    "file": "reports/morning/2026-12-02.html",
+    "updated": "2026-12-02T09:21:39+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "asia-close-2026-12-01",
     "type": "asia-close",
     "title": "亞洲收盤報｜台韓續漲、日股輪動，港中科技回吐｜2026-12-01",
