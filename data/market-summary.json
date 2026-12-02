@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-01T09:03:28+08:00",
+  "updated_at": "2026-12-02T10:28:29+08:00",
   "source_reports": [
-    "morning-2026-12-01",
-    "asia-close-2026-11-30"
+    "morning-2026-12-02",
+    "asia-close-2026-12-01"
   ],
   "global_macro": {
-    "headline": "美元短債偏強",
-    "summary": "美元與美債短端殖利率走高，AI估值仍受資金成本牽制；本週就業數據將檢驗Fed預期。"
+    "headline": "油債同升壓估值",
+    "summary": "美國製造業與職缺偏強，油價及美債殖利率同步走高，Fed轉鬆與AI估值空間受壓。"
   },
   "asia_markets": {
-    "headline": "台韓領漲亞股",
-    "summary": "昨收台韓由晶圓與記憶體帶動急升，日本設備股接力；中國政策行情仍待需求驗證。"
+    "headline": "台韓強港中弱",
+    "summary": "前一交易日台韓硬體鏈續漲，日本轉向零組件與金融；港中科技回吐，區域行情分化。"
   },
   "ai_semiconductor": {
-    "headline": "儲存鏈接棒",
-    "summary": "美股記憶體與ASIC續強，台韓HBM及封裝同步回補；NVIDIA出口核驗使交付節奏仍待確認。"
+    "headline": "推論架構競逐",
+    "summary": "NVIDIA與Cerebras合作、AWS擴充模型與算力，焦點轉向推論成本及實際部署。"
   },
   "fund_flow": {
-    "headline": "外資回補台韓",
-    "summary": "昨韓國外資淨買約2.87兆韓元，台股電子權值亦獲回補；今日資金續流仍待盤後資料確認。"
+    "headline": "韓國外資續買",
+    "summary": "前一交易日韓國外資續淨買，台股零組件承接買盤；今日外資與ETF流向仍待盤後資料確認。"
   }
 }
