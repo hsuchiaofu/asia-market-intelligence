@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-02T10:28:29+08:00",
+  "updated_at": "2026-12-03T09:43:15+08:00",
   "source_reports": [
-    "morning-2026-12-02",
-    "asia-close-2026-12-01"
+    "morning-2026-12-03",
+    "asia-close-2026-12-02"
   ],
   "global_macro": {
-    "headline": "油債同升壓估值",
-    "summary": "美國製造業與職缺偏強，油價及美債殖利率同步走高，Fed轉鬆與AI估值空間受壓。"
+    "headline": "油債齊升壓估值",
+    "summary": "美國就業仍增，油價與長債殖利率續升，Fed寬鬆預期及科技估值受考驗。"
   },
   "asia_markets": {
-    "headline": "台韓強港中弱",
-    "summary": "前一交易日台韓硬體鏈續漲，日本轉向零組件與金融；港中科技回吐，區域行情分化。"
+    "headline": "韓日晶片強台港弱",
+    "summary": "昨日日韓晶片鏈收漲，台股高開低走、港股汽車受壓，亞洲買盤更挑訂單與估值。"
   },
   "ai_semiconductor": {
-    "headline": "推論架構競逐",
-    "summary": "NVIDIA與Cerebras合作、AWS擴充模型與算力，焦點轉向推論成本及實際部署。"
+    "headline": "晶片交付受檢驗",
+    "summary": "NVIDIA新品帶動供應鏈期待，但出口合規與高成本使焦點轉向可交貨訂單及現金流。"
   },
   "fund_flow": {
     "headline": "韓國外資續買",
-    "summary": "前一交易日韓國外資續淨買，台股零組件承接買盤；今日外資與ETF流向仍待盤後資料確認。"
+    "summary": "昨日韓國外資連五日買超，記憶體受青睞；台灣與今日資金流仍待可靠盤後資料。"
   }
 }
