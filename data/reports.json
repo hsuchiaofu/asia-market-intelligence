@@ -1,5 +1,17 @@
 [
   {
+    "id": "morning-2026-12-03",
+    "type": "morning",
+    "title": "全球新聞晨報｜AI晶片受壓與市場輪動｜2026-12-03",
+    "date": "2026-12-03",
+    "summary": "12月2日美股多數成分股上漲，NVIDIA下跌卻使那斯達克收低；歐股全面上揚，日韓晶片走強而台灣與香港回落。美國民間新增就業7.6萬，油價及長債殖利率續升，AI投資回報與出口合規成為今日焦點。",
+    "file": "reports/morning/2026-12-03.html",
+    "updated": "2026-12-03T09:32:19+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "asia-close-2026-12-02",
     "type": "asia-close",
     "title": "亞洲收盤報｜日韓晶片續強、台股沖高翻黑，港中分化｜2026-12-02",
