@@ -1,5 +1,17 @@
 [
   {
+    "id": "morning-2026-12-04",
+    "type": "morning",
+    "title": "全球新聞晨報｜AI合規與資安震盪、日韓台晶片反彈｜2026-12-04",
+    "date": "2026-12-04",
+    "summary": "NVIDIA參院作證令晶片出口合規成為AI投資焦點；美國資安警告引發加密資產急跌，但科技股支撐那斯達克。日韓台晶片反彈、港中走弱；美國服務業擴張與就業數據牽動Fed，油價回落而黃金上揚。",
+    "file": "reports/morning/2026-12-04.html",
+    "updated": "2026-12-04T08:55:01+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "asia-close-2026-12-03",
     "type": "asia-close",
     "title": "亞洲收盤報｜日韓AI晶片領漲、台股反彈，港中仍受高利率壓制｜2026-12-03",
