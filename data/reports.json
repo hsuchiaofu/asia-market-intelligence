@@ -1,5 +1,17 @@
 [
   {
+    "id": "morning-2026-12-05",
+    "type": "morning",
+    "title": "全球新聞晨報｜美國就業轉弱、NVIDIA申報延遲與AI股重挫｜2026-12-05",
+    "date": "2026-12-05",
+    "summary": "美國11月非農減少6,000人，債息回落卻未能抵銷AI估值疑慮；NVIDIA申報延遲並揭露內控重大缺失，美股科技與日韓台晶片鏈重挫。歐股分化、油價續跌，Fed下周決策與AI投資回報成為焦點。",
+    "file": "reports/morning/2026-12-05.html",
+    "updated": "2026-12-05T08:57:28+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "asia-close-2026-12-04",
     "type": "asia-close",
     "title": "亞洲收盤報｜OpenAI疑慮引爆AI去槓桿，日韓台晶片股領跌｜2026-12-04",
