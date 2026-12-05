@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-04T09:41:58+08:00",
+  "updated_at": "2026-12-05T19:11:58+08:00",
   "source_reports": [
-    "morning-2026-12-04",
-    "asia-close-2026-12-03"
+    "morning-2026-12-05",
+    "asia-close-2026-12-04"
   ],
   "global_macro": {
-    "headline": "美元債息壓估值",
-    "summary": "美國服務業擴張、初領失業金下降，美元與長債殖利率維持高位，Fed決策仍看非農與通膨。"
+    "headline": "弱就業難救科技",
+    "summary": "美國就業轉弱帶動債息回落，AI股仍跌；Fed下週須權衡聘僱放慢與通膨。"
   },
   "asia_markets": {
-    "headline": "日韓台晶片領漲",
-    "summary": "昨日亞股由日韓台晶片鏈領漲，港中大型權值續弱，區域反彈仍集中於AI硬體。"
+    "headline": "亞股晶片齊跌",
+    "summary": "週五日韓台由HBM、設備與代工領跌，港中科技亦弱，防禦消費與銀行相對抗跌。"
   },
   "ai_semiconductor": {
-    "headline": "晶片合規成焦點",
-    "summary": "NVIDIA出口合規質詢使供應鏈終端追蹤受關注；HBM與設備需求仍需訂單及交付驗證。"
+    "headline": "AI回報遭檢驗",
+    "summary": "模型商收入疑慮與NVIDIA申報延遲疊加，GPU、HBM及伺服器估值承壓，尚無訂單取消證據。"
   },
   "fund_flow": {
-    "headline": "韓國外資買晶片",
-    "summary": "昨日韓國外資與機構買進記憶體；台灣外資及今日跨市場淨流向尚無可靠資料。"
+    "headline": "韓台外資轉賣",
+    "summary": "週五韓國外資轉賣記憶體，台灣外資賣超412億元；週末無新淨流向可驗。"
   }
 }
