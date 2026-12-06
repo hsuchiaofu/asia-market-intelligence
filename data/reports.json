@@ -1,5 +1,17 @@
 [
   {
+    "id": "morning-2026-12-06",
+    "type": "morning",
+    "title": "全球新聞晨報｜AI密碼學揭露、霍爾木茲風險與Fed決策｜2026-12-06",
+    "date": "2026-12-06",
+    "summary": "OpenAI與Anthropic共同揭露未發布模型發現密碼學弱點，強調目前沒有立即公共威脅；伊朗聲稱霍爾木茲海峽油輪爆炸，仍待獨立查證。週末股市休市，市場聚焦Fed決策、AI治理與能源風險。",
+    "file": "reports/morning/2026-12-06.html",
+    "updated": "2026-12-06T09:41:22+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "morning-2026-12-05",
     "type": "morning",
     "title": "全球新聞晨報｜美國就業轉弱、NVIDIA申報延遲與AI股重挫｜2026-12-05",
