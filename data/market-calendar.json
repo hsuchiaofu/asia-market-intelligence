@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-11-29T10:40:33+08:00",
-  "week_start": "2026-11-30",
-  "week_end": "2026-12-06",
+  "updated_at": "2026-12-06T12:01:48+08:00",
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-13",
   "days": [
     {
-      "date": "2026-11-30",
-      "label": "Mon (11/30)",
-      "event": "中國11月官方製造業／非製造業PMI"
-    },
-    {
-      "date": "2026-12-01",
-      "label": "Tue (12/1)",
-      "event": "美國11月ISM製造業PMI、10月JOLTS職位空缺；NIO 財報"
-    },
-    {
-      "date": "2026-12-02",
-      "label": "Wed (12/2)",
-      "event": "韓國11月CPI；澳洲Q3 GDP；Marvell 財報"
-    },
-    {
-      "date": "2026-12-03",
-      "label": "Thu (12/3)",
-      "event": "美國11月ISM服務業PMI"
-    },
-    {
-      "date": "2026-12-04",
-      "label": "Fri (12/4)",
-      "event": "美國11月非農就業、失業率；美國12月密西根大學消費者信心初值"
-    },
-    {
-      "date": "2026-12-05",
-      "label": "Sat (12/5)",
+      "date": "2026-12-07",
+      "label": "Mon (12/7)",
       "event": "No major scheduled events."
     },
     {
-      "date": "2026-12-06",
-      "label": "Sun (12/6)",
+      "date": "2026-12-08",
+      "label": "Tue (12/8)",
+      "event": "中國11月進出口／貿易順差；日本Q3 GDP修正值；澳洲央行利率決議；美國10月貿易收支"
+    },
+    {
+      "date": "2026-12-09",
+      "label": "Wed (12/9)",
+      "event": "中國11月CPI／PPI；台灣11月進出口統計"
+    },
+    {
+      "date": "2026-12-10",
+      "label": "Thu (12/10)",
+      "event": "Fed利率決議與主席記者會；美國11月CPI（含核心CPI）；Broadcom 財報"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "Fri (12/11)",
+      "event": "Costco 財報"
+    },
+    {
+      "date": "2026-12-12",
+      "label": "Sat (12/12)",
+      "event": "No major scheduled events."
+    },
+    {
+      "date": "2026-12-13",
+      "label": "Sun (12/13)",
       "event": "No major scheduled events."
     }
   ]
