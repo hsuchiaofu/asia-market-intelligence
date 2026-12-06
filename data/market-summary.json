@@ -1,23 +1,22 @@
 {
-  "updated_at": "2026-12-05T19:11:58+08:00",
+  "updated_at": "2026-12-06T13:24:47+08:00",
   "source_reports": [
-    "morning-2026-12-05",
-    "asia-close-2026-12-04"
+    "morning-2026-12-06"
   ],
   "global_macro": {
-    "headline": "弱就業難救科技",
-    "summary": "美國就業轉弱帶動債息回落，AI股仍跌；Fed下週須權衡聘僱放慢與通膨。"
+    "headline": "Fed與能源待驗",
+    "summary": "弱就業壓低美債殖利率，Fed決策仍牽動估值；霍爾木茲油輪消息尚待核實。"
   },
   "asia_markets": {
-    "headline": "亞股晶片齊跌",
-    "summary": "週五日韓台由HBM、設備與代工領跌，港中科技亦弱，防禦消費與銀行相對抗跌。"
+    "headline": "晶片鏈待開市",
+    "summary": "日韓台上個交易日由記憶體、設備與代工領跌；週末休市，新消息尚未反映於股價。"
   },
   "ai_semiconductor": {
-    "headline": "AI回報遭檢驗",
-    "summary": "模型商收入疑慮與NVIDIA申報延遲疊加，GPU、HBM及伺服器估值承壓，尚無訂單取消證據。"
+    "headline": "AI安全成新變數",
+    "summary": "OpenAI與Anthropic揭露模型安全研究，雲端防護或受關注；晶片新增需求仍待訂單驗證。"
   },
   "fund_flow": {
-    "headline": "韓台外資轉賣",
-    "summary": "週五韓國外資轉賣記憶體，台灣外資賣超412億元；週末無新淨流向可驗。"
+    "headline": "資金流待驗",
+    "summary": "週末無新外資或ETF淨流向；日韓台晶片鏈是否續遭減碼，須待開市後資料確認。"
   }
 }
