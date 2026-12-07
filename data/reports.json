@@ -1,5 +1,17 @@
 [
   {
+    "id": "asia-close-2026-12-07",
+    "type": "asia-close",
+    "title": "亞洲收盤報｜NVIDIA合規疑慮擴散，台股重挫、亞洲AI鏈分化｜2026-12-07",
+    "date": "2026-12-07",
+    "summary": "NVIDIA申報與出貨合規疑慮延續全球AI去槓桿，台股重挫5.07%，日韓晶片權值續弱；香港科技逆勢反彈，中國政策訊號帶動消費與地產抗跌，但高殖利率、Fed升息與能源風險仍壓抑區域風險偏好。",
+    "file": "reports/asia-close/2026-12-07.html",
+    "updated": "2026-12-07T18:18:16+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "morning-2026-12-07",
     "type": "morning",
     "title": "全球新聞晨報｜美股延長交易、阿曼灣油輪事件與Fed決策｜2026-12-07",
