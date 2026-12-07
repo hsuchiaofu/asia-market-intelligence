@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-06T13:24:47+08:00",
+  "updated_at": "2026-12-07T09:06:18+08:00",
   "source_reports": [
-    "morning-2026-12-06"
+    "morning-2026-12-07"
   ],
   "global_macro": {
-    "headline": "Fed與能源待驗",
-    "summary": "弱就業壓低美債殖利率，Fed決策仍牽動估值；霍爾木茲油輪消息尚待核實。"
+    "headline": "Fed與油市角力",
+    "summary": "就業轉弱令美債殖利率回落；Fed決策前，阿曼灣事件的能源供應影響仍待核實。"
   },
   "asia_markets": {
-    "headline": "晶片鏈待開市",
-    "summary": "日韓台上個交易日由記憶體、設備與代工領跌；週末休市，新消息尚未反映於股價。"
+    "headline": "亞股驗證賣壓",
+    "summary": "上週五日韓台晶片鏈領跌，港中科技亦弱；週一開市將檢驗賣壓是否延續。"
   },
   "ai_semiconductor": {
-    "headline": "AI安全成新變數",
-    "summary": "OpenAI與Anthropic揭露模型安全研究，雲端防護或受關注；晶片新增需求仍待訂單驗證。"
+    "headline": "ASIC需求待驗",
+    "summary": "AI收入與資本支出回收疑慮未解；Broadcom財報將檢驗ASIC與互連需求。"
   },
   "fund_flow": {
-    "headline": "資金流待驗",
-    "summary": "週末無新外資或ETF淨流向；日韓台晶片鏈是否續遭減碼，須待開市後資料確認。"
+    "headline": "新週流向待確認",
+    "summary": "週一外資與ETF淨流向尚無可靠數據；晶片鏈是否續遭減碼，待正式交易資料確認。"
   }
 }
