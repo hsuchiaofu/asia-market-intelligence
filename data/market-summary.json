@@ -1,22 +1,23 @@
 {
-  "updated_at": "2026-12-07T09:06:18+08:00",
+  "updated_at": "2026-12-08T09:56:04+08:00",
   "source_reports": [
-    "morning-2026-12-07"
+    "morning-2026-12-08",
+    "asia-close-2026-12-07"
   ],
   "global_macro": {
-    "headline": "Fed與油市角力",
-    "summary": "就業轉弱令美債殖利率回落；Fed決策前，阿曼灣事件的能源供應影響仍待核實。"
+    "headline": "Fed決策壓估值",
+    "summary": "美債十年殖利率仍在5%附近，科技股承壓；荷莫茲船舶事件未核實，油價反而收跌。"
   },
   "asia_markets": {
-    "headline": "亞股驗證賣壓",
-    "summary": "上週五日韓台晶片鏈領跌，港中科技亦弱；週一開市將檢驗賣壓是否延續。"
+    "headline": "台灣晶片鏈領跌",
+    "summary": "昨日台灣AI硬體鏈重挫，日韓跌幅較小；香港逆勢走強，中國資金轉向內需與地產。"
   },
   "ai_semiconductor": {
-    "headline": "ASIC需求待驗",
-    "summary": "AI收入與資本支出回收疑慮未解；Broadcom財報將檢驗ASIC與互連需求。"
+    "headline": "晶片交付待釐清",
+    "summary": "NVIDIA申報與出貨合規疑慮牽動台灣供應鏈；股價下跌尚不能推定GPU訂單取消。"
   },
   "fund_flow": {
-    "headline": "新週流向待確認",
-    "summary": "週一外資與ETF淨流向尚無可靠數據；晶片鏈是否續遭減碼，待正式交易資料確認。"
+    "headline": "韓國外資續賣",
+    "summary": "昨日韓國外資淨賣超約5,860億韓元，記憶體股反彈未守；台灣與今日流向仍待確認。"
   }
 }
