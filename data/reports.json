@@ -1,5 +1,17 @@
 [
   {
+    "id": "morning-2026-12-08",
+    "type": "morning",
+    "title": "全球新聞晨報｜AI股續跌、台股重挫與荷莫茲航運風險｜2026-12-08",
+    "date": "2026-12-08",
+    "summary": "12月7日NVIDIA、Tesla拖累美股，台股跌5.07%；Fed決策與AI資本回報成為市場主線。荷莫茲海峽船舶事件說法未完全吻合，油價收跌，需分辨供應風險與實際價格反應。",
+    "file": "reports/morning/2026-12-08.html",
+    "updated": "2026-12-08T08:44:16+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "asia-close-2026-12-07",
     "type": "asia-close",
     "title": "亞洲收盤報｜NVIDIA合規疑慮擴散，台股重挫、亞洲AI鏈分化｜2026-12-07",
