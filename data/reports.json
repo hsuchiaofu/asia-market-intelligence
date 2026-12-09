@@ -1,5 +1,17 @@
 [
   {
+    "id": "morning-2026-12-09",
+    "type": "morning",
+    "title": "全球新聞晨報｜科技股反彈、晶片合規與Fed決議｜2026-12-09",
+    "date": "2026-12-09",
+    "summary": "12月8日美股科技權值反彈，但NVIDIA與小型股續跌；美國新起訴凸顯AI伺服器出口合規風險，Synopsys財報支持EDA需求。Fed決議與通膨數據將檢驗利率及估值。",
+    "file": "reports/morning/2026-12-09.html",
+    "updated": "2026-12-09T08:49:56+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "asia-close-2026-12-08",
     "type": "asia-close",
     "title": "亞洲收盤報｜晶片股跌深反彈，中國貿易與政策支撐風險修復｜2026-12-08",
