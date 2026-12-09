@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-08T09:56:04+08:00",
+  "updated_at": "2026-12-09T09:18:22+08:00",
   "source_reports": [
-    "morning-2026-12-08",
-    "asia-close-2026-12-07"
+    "morning-2026-12-09",
+    "asia-close-2026-12-08"
   ],
   "global_macro": {
-    "headline": "Fed決策壓估值",
-    "summary": "美債十年殖利率仍在5%附近，科技股承壓；荷莫茲船舶事件未核實，油價反而收跌。"
+    "headline": "Fed決議牽動估值",
+    "summary": "美債短端殖利率走高、油價反彈；Fed今夜決議前，高估值科技股仍受資金成本牽制。"
   },
   "asia_markets": {
-    "headline": "台灣晶片鏈領跌",
-    "summary": "昨日台灣AI硬體鏈重挫，日韓跌幅較小；香港逆勢走強，中國資金轉向內需與地產。"
+    "headline": "亞股反彈分化",
+    "summary": "昨日日韓晶片股回補，中國政策與貿易數據支撐陸港；台股翻紅但台積電仍跌。"
   },
   "ai_semiconductor": {
-    "headline": "晶片交付待釐清",
-    "summary": "NVIDIA申報與出貨合規疑慮牽動台灣供應鏈；股價下跌尚不能推定GPU訂單取消。"
+    "headline": "合規與需求並行",
+    "summary": "美國AI伺服器轉運起訴凸顯合規風險；Synopsys訂單支持設計需求，NVIDIA仍弱。"
   },
   "fund_flow": {
-    "headline": "韓國外資續賣",
-    "summary": "昨日韓國外資淨賣超約5,860億韓元，記憶體股反彈未守；台灣與今日流向仍待確認。"
+    "headline": "韓股外資逆勢賣",
+    "summary": "昨日韓股大漲，外資仍淨賣超約1.005兆韓元，由本地機構承接；今日流向待確認。"
   }
 }
