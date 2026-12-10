@@ -1,5 +1,17 @@
 [
   {
+    "id": "morning-2026-12-10",
+    "type": "morning",
+    "title": "全球新聞晨報｜Fed升息、Broadcom財報與NVIDIA申報｜2026-12-10",
+    "date": "2026-12-10",
+    "summary": "Fed升息至4.00%至4.25%並預示2027年進一步緊縮；Broadcom AI晶片收入大增，NVIDIA補交10-Q但出口合規風險未解。全球股市分歧，市場等待美國通膨數據。",
+    "file": "reports/morning/2026-12-10.html",
+    "updated": "2026-12-10T13:41:57+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "asia-close-2026-12-09",
     "type": "asia-close",
     "title": "亞洲收盤報｜Fed與NVIDIA事件前降風險，晶片權值回吐｜2026-12-09",
