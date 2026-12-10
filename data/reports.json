@@ -1,5 +1,17 @@
 [
   {
+    "id": "asia-close-2026-12-10",
+    "type": "asia-close",
+    "title": "亞洲收盤報｜Fed升息落地，半導體反彈但AI融資風險升溫｜2026-12-10",
+    "date": "2026-12-10",
+    "summary": "Fed升息與NVIDIA補交文件後，亞洲半導體股普遍反彈；中國消費與晶片股擴大漲勢，但Nscale暫停Anthropic資料中心工程提醒市場重新檢視AI基建融資風險。",
+    "file": "reports/asia-close/2026-12-10.html",
+    "updated": "2026-12-10T21:14:56+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "morning-2026-12-10",
     "type": "morning",
     "title": "全球新聞晨報｜Fed升息、Broadcom財報與NVIDIA申報｜2026-12-10",
