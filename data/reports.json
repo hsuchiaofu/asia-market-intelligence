@@ -1,5 +1,17 @@
 [
   {
+    "id": "morning-2026-12-11",
+    "type": "morning",
+    "title": "全球新聞晨報｜CPI與AI融資風險衝擊全球股市｜2026-12-11",
+    "date": "2026-12-11",
+    "summary": "美國11月CPI年增3.7%，Fed升息後全球股市承壓；美股四大指數跌約3%，台積電11月營收年增63.5%，AI需求與基建融資風險並存。",
+    "file": "reports/morning/2026-12-11.html",
+    "updated": "2026-12-11T08:47:55+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "asia-close-2026-12-10",
     "type": "asia-close",
     "title": "亞洲收盤報｜Fed升息落地，半導體反彈但AI融資風險升溫｜2026-12-10",
