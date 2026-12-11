@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-10T23:49:06+08:00",
+  "updated_at": "2026-12-11T12:23:37+08:00",
   "source_reports": [
-    "morning-2026-12-10",
+    "morning-2026-12-11",
     "asia-close-2026-12-10"
   ],
   "global_macro": {
-    "headline": "升息後債息回落",
-    "summary": "Fed升息後美債殖利率回落，暫緩科技估值壓力；通膨數據仍決定後續方向。"
+    "headline": "通膨黏著壓估值",
+    "summary": "Fed升息後核心通膨仍黏著，美元轉強；美債避險買盤未能阻止股市廣泛下跌。"
   },
   "asia_markets": {
-    "headline": "亞股反彈仍分化",
-    "summary": "日韓晶片股回補，中國消費與半導體普漲；台股由聯發科接棒，港股大盤微跌。"
+    "headline": "亞股反彈待考驗",
+    "summary": "昨日日韓晶片及中國消費股領漲，但收盤早於美股急跌；今日區域走勢仍待驗證。"
   },
   "ai_semiconductor": {
-    "headline": "晶片需求看融資",
-    "summary": "Broadcom與台積電營收支撐AI需求，Nscale工程暫停凸顯資料中心融資風險。"
+    "headline": "晶片強機房承壓",
+    "summary": "台積電與Broadcom營收支撐晶片需求，Nscale工程暫停凸顯機房融資與交付風險。"
   },
   "fund_flow": {
-    "headline": "韓股外資續賣",
-    "summary": "韓股晶片反彈但外資仍賣出，機構買盤支撐；其他市場淨流向未在兩份報告確認。"
+    "headline": "韓股外資逆勢賣",
+    "summary": "昨日韓股晶片反彈，外資仍賣出、機構買盤支撐；今日及其他市場淨流向尚未確認。"
   }
 }
