@@ -1,5 +1,17 @@
 [
   {
+    "id": "morning-2026-12-12",
+    "type": "morning",
+    "title": "全球新聞晨報｜油價急跌與晶片反彈未化解資金風險｜2026-12-12",
+    "date": "2026-12-12",
+    "summary": "12月11日油價急跌、晶片股反彈，美股標普與那斯達克回升，但道瓊及小型股續跌；亞洲科技股重挫，AI融資與Fed緊縮風險仍待驗證。",
+    "file": "reports/morning/2026-12-12.html",
+    "updated": "2026-12-12T09:22:36+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "asia-close-2026-12-11",
     "type": "asia-close",
     "title": "亞洲收盤報｜通膨與AI融資疑慮引爆科技去槓桿｜2026-12-11",
