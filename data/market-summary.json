@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-11T12:23:37+08:00",
+  "updated_at": "2026-12-12T11:33:09+08:00",
   "source_reports": [
-    "morning-2026-12-11",
-    "asia-close-2026-12-10"
+    "morning-2026-12-12",
+    "asia-close-2026-12-11"
   ],
   "global_macro": {
-    "headline": "通膨黏著壓估值",
-    "summary": "Fed升息後核心通膨仍黏著，美元轉強；美債避險買盤未能阻止股市廣泛下跌。"
+    "headline": "油跌緩和利率壓力",
+    "summary": "油價急跌帶動美債殖利率回落，但Fed升息與通膨黏著仍限制風險偏好。"
   },
   "asia_markets": {
-    "headline": "亞股反彈待考驗",
-    "summary": "昨日日韓晶片及中國消費股領漲，但收盤早於美股急跌；今日區域走勢仍待驗證。"
+    "headline": "亞洲科技先行重挫",
+    "summary": "週五台日韓晶片鏈重挫，中港受內需政策支撐而跌幅較小；亞洲收盤早於美股晶片反彈。"
   },
   "ai_semiconductor": {
-    "headline": "晶片強機房承壓",
-    "summary": "台積電與Broadcom營收支撐晶片需求，Nscale工程暫停凸顯機房融資與交付風險。"
+    "headline": "晶片需求融資分化",
+    "summary": "台積電與Broadcom營收支撐需求；Nscale工程暫停，使機房融資與交付成為焦點。"
   },
   "fund_flow": {
-    "headline": "韓股外資逆勢賣",
-    "summary": "昨日韓股晶片反彈，外資仍賣出、機構買盤支撐；今日及其他市場淨流向尚未確認。"
+    "headline": "韓國外資大幅賣超",
+    "summary": "週五韓股外資賣超逾3兆韓元，記憶體權值承壓；週末沒有新淨流向可驗證。"
   }
 }
