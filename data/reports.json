@@ -1,5 +1,17 @@
 [
   {
+    "id": "asia-close-2026-12-14",
+    "type": "asia-close",
+    "title": "亞洲收盤報｜半導體超跌修復，台股高開低走｜2026-12-14",
+    "date": "2026-12-14",
+    "summary": "美股晶片股止跌與油價回落推動日韓台科技股反彈，但台股回吐多數升幅、A股半導體續弱；BOJ升息預期與本週通膨、財報事件仍限制風險偏好。",
+    "file": "reports/asia-close/2026-12-14.html",
+    "updated": "2026-12-14T20:12:05+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "morning-2026-12-14",
     "type": "morning",
     "title": "全球新聞晨報｜日本短觀改善與G20聚焦AI及晶片貿易｜2026-12-14",
