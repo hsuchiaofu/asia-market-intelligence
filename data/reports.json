@@ -1,5 +1,17 @@
 [
   {
+    "id": "morning-2026-12-15",
+    "type": "morning",
+    "title": "全球晨報｜AI雲端營收躍升，股債仍審慎｜2026-12-15",
+    "date": "2026-12-15",
+    "summary": "Oracle雲端營收強勁，但資本支出及合約餘額引發疑慮；美股週一反彈失敗，亞洲晶片股修復，美元與殖利率仍牽動估值。",
+    "file": "reports/morning/2026-12-15.html",
+    "updated": "2026-12-15T08:41:05+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "asia-close-2026-12-14",
     "type": "asia-close",
     "title": "亞洲收盤報｜半導體超跌修復，台股高開低走｜2026-12-14",
