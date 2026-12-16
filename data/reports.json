@@ -1,5 +1,17 @@
 [
   {
+    "id": "morning-2026-12-16",
+    "type": "morning",
+    "title": "全球晨報｜AI晶片出口轉折，全球股市續跌｜2026-12-16",
+    "date": "2026-12-16",
+    "summary": "NVIDIA暫停部分對中國AI晶片出貨，美國PPI降溫但核心壓力仍在；美歐亞股市普跌，AI投資回報與政策風險主導定價。",
+    "file": "reports/morning/2026-12-16.html",
+    "updated": "2026-12-16T08:17:51+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "asia-close-2026-12-15",
     "type": "asia-close",
     "title": "亞洲收盤報｜AI去槓桿再起，中國硬科技逆勢｜2026-12-15",
