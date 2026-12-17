@@ -1,5 +1,17 @@
 [
   {
+    "id": "morning-2026-12-17",
+    "type": "morning",
+    "title": "全球晨報｜美股晶片反彈，歐亞與利率分化｜2026-12-17",
+    "date": "2026-12-17",
+    "summary": "Apple與Micron公布美國製記憶體合作，美股AI晶片帶動反彈；歐股續跌、亞洲分化，美元與美債殖利率上行，能源風險回升。",
+    "file": "reports/morning/2026-12-17.html",
+    "updated": "2026-12-17T10:10:03+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "asia-close-2026-12-16",
     "type": "asia-close",
     "title": "亞洲收盤報｜AI硬體低接回流，台股深V反轉｜2026-12-16",
