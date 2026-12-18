@@ -1,5 +1,17 @@
 [
   {
+    "id": "morning-2026-12-18",
+    "type": "morning",
+    "title": "全球晨報｜AI強彈遇上央行與能源壓力｜2026-12-18",
+    "date": "2026-12-18",
+    "summary": "美股AI晶片續強、Micron公布創紀錄財報；ECB升息、英國央行維持利率，油價與美債殖利率上行，北亞科技反彈而中港偏弱。",
+    "file": "reports/morning/2026-12-18.html",
+    "updated": "2026-12-18T09:14:13+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "asia-close-2026-12-17",
     "type": "asia-close",
     "title": "亞洲收盤報｜晶片股強彈，亞洲風險偏好分化｜2026-12-17",
