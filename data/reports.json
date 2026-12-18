@@ -1,5 +1,17 @@
 [
   {
+    "id": "asia-close-2026-12-18",
+    "type": "asia-close",
+    "title": "亞洲收盤報｜AI反彈降溫，央行與利率重掌定價｜2026-12-18",
+    "date": "2026-12-18",
+    "summary": "美股AI與半導體急彈支撐亞洲早盤，但Micron盤後回吐、BOJ升息與高殖利率令北亞漲幅收斂，港股金融回升，A股則由高開轉為成長股下跌。",
+    "file": "reports/asia-close/2026-12-18.html",
+    "updated": "2026-12-18T17:01:41+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "morning-2026-12-18",
     "type": "morning",
     "title": "全球晨報｜AI強彈遇上央行與能源壓力｜2026-12-18",
