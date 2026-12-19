@@ -1,5 +1,17 @@
 [
   {
+    "id": "morning-2026-12-19",
+    "type": "morning",
+    "title": "全球晨報｜美股續彈、日銀升息與記憶體分化｜2026-12-19",
+    "date": "2026-12-19",
+    "summary": "美股連三日反彈但Micron下跌；日本央行升息至1.5%，歐股與日台上漲、韓股微跌，中東風險與美元反彈限制AI估值擴張。",
+    "file": "reports/morning/2026-12-19.html",
+    "updated": "2026-12-19T09:33:19+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "asia-close-2026-12-18",
     "type": "asia-close",
     "title": "亞洲收盤報｜AI反彈降溫，央行與利率重掌定價｜2026-12-18",
