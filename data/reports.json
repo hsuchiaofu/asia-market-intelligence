@@ -1,5 +1,17 @@
 [
   {
+    "id": "morning-2026-12-22",
+    "type": "morning",
+    "title": "全球晨報｜眾院通過晶片管制，AI股反彈分化｜2026-12-22",
+    "date": "2026-12-22",
+    "summary": "美國眾院通過AI晶片出口管制法案並送交總統；21日全球股市普遍收高，但半導體、利率與能源風險使AI反彈分化。",
+    "file": "reports/morning/2026-12-22.html",
+    "updated": "2026-12-22T08:56:50+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "asia-close-2026-12-21",
     "type": "asia-close",
     "title": "亞洲收盤報｜AI風險偏好回暖，出口管制重塑選股｜2026-12-21",
