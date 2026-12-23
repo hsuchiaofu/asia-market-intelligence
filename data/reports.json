@@ -1,5 +1,17 @@
 [
   {
+    "id": "morning-2026-12-23",
+    "type": "morning",
+    "title": "全球晨報｜晶片管制衝擊AI鏈，能源與利率夾擊｜2026-12-23",
+    "date": "2026-12-23",
+    "summary": "美國晶片出口限制引發全球半導體股回落，Intel中國採購承諾仍非正式訂單；油價上揚與美債殖利率高企，市場等待PCE驗證Fed路徑。",
+    "file": "reports/morning/2026-12-23.html",
+    "updated": "2026-12-23T08:17:37+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "asia-close-2026-12-22",
     "type": "asia-close",
     "title": "亞洲收盤報｜晶片管制壓抑AI，防禦資產承接資金｜2026-12-22",
