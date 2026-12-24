@@ -1,5 +1,17 @@
 [
   {
+    "id": "morning-2026-12-24",
+    "type": "morning",
+    "title": "全球晨報｜美中延長休戰，通膨與晶片政策仍牽制AI｜2026-12-24",
+    "date": "2026-12-24",
+    "summary": "美中延長貿易休戰六個月，美歐股市反彈；美國11月PCE年增3.8%、10年債殖利率約5.03%，晶片出口法案未定，AI供應鏈仍須核對實際訂單與政策。",
+    "file": "reports/morning/2026-12-24.html",
+    "updated": "2026-12-24T08:57:13+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "asia-close-2026-12-23",
     "type": "asia-close",
     "title": "亞洲收盤報｜晶片風險擴大分化，韓港逆勢反彈｜2026-12-23",
