@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-23T09:00:30+08:00",
+  "updated_at": "2026-12-24T10:06:47+08:00",
   "source_reports": [
-    "morning-2026-12-23",
-    "asia-close-2026-12-22"
+    "morning-2026-12-24",
+    "asia-close-2026-12-23"
   ],
   "global_macro": {
-    "headline": "利率油價夾擊",
-    "summary": "美債殖利率維持高位、油價走升，市場等待美國PCE確認Fed利率路徑。"
+    "headline": "休戰緩壓通膨黏",
+    "summary": "美中延長貿易休戰、油價回落；美國PCE仍高，約5%美債殖利率限制估值。"
   },
   "asia_markets": {
-    "headline": "晶片弱防禦強",
-    "summary": "昨台日韓半導體承壓，中國成長股偏弱；香港金融與公用事業支撐大盤。"
+    "headline": "亞股分化待驗",
+    "summary": "昨台日晶片股下跌、韓港反彈，中國成長股偏弱；美股回升後亞洲走勢待驗。"
   },
   "ai_semiconductor": {
-    "headline": "管制重估晶片",
-    "summary": "美國晶片出口限制牽動GPU、HBM與設備鏈；Intel中國採購意向尚未成正式訂單。"
+    "headline": "晶片反彈待驗",
+    "summary": "美股晶片股止跌，但出口法案尚待總統決定；GPU、設備與HBM訂單仍須核實。"
   },
   "fund_flow": {
-    "headline": "韓資續賣晶片",
-    "summary": "昨韓國外資續賣半導體；台灣外資與ETF淨流向缺乏一致數據，暫不推估。"
+    "headline": "韓資回補權值",
+    "summary": "昨韓國外資終止連13日賣超並回補三星；台灣與ETF最新淨流量待核實。"
   }
 }
