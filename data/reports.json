@@ -1,5 +1,17 @@
 [
   {
+    "id": "morning-2026-12-25",
+    "type": "morning",
+    "title": "全球晨報｜晶片法案轉向簽署，假期股市上行｜2026-12-25",
+    "date": "2026-12-25",
+    "summary": "川普表態將簽署對中先進晶片出口法案，美股與歐亞股市於平安夜多數上漲；SK hynix公布百億美元AI基金，高殖利率與假期薄量仍限制風險偏好。",
+    "file": "reports/morning/2026-12-25.html",
+    "updated": "2026-12-25T08:57:21+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "asia-close-2026-12-24",
     "type": "asia-close",
     "title": "亞洲收盤報｜休戰訊號帶動晶片修復，薄量限制追價｜2026-12-24",
