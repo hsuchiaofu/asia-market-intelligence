@@ -1,5 +1,17 @@
 [
   {
+    "id": "morning-2026-12-28",
+    "type": "morning",
+    "title": "全球晨報｜晶片法案轉向、HBM4E量產與日銀分歧｜2026-12-28",
+    "date": "2026-12-28",
+    "summary": "川普改稱不簽署晶片出口法案但容其推進，SK hynix啟動HBM4E量產；日本央行意見顯示升息分歧，11月工業生產僅增0.2%，節後市場等待重新定價。",
+    "file": "reports/morning/2026-12-28.html",
+    "updated": "2026-12-28T11:26:21+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "morning-2026-12-27",
     "type": "morning",
     "title": "全球晨報｜中國工業利潤降速，停火後能源風險回升｜2026-12-27",
