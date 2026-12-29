@@ -1,5 +1,17 @@
 [
   {
+    "id": "morning-2026-12-29",
+    "type": "morning",
+    "title": "全球晨報｜晶片出口新規、古巴衝突與AI供應鏈｜2026-12-29",
+    "date": "2026-12-29",
+    "summary": "美國晶片出口新法預期生效與古巴空襲壓低美股，歐股卻上漲；新加坡起訴AI伺服器轉移案，中國審議AI法草案，美元及高殖利率持續牽動科技估值。",
+    "file": "reports/morning/2026-12-29.html",
+    "updated": "2026-12-29T11:33:26+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "asia-close-2026-12-28",
     "type": "asia-close",
     "title": "亞洲收盤報｜晶片管制壓低韓股，光通訊逆勢走強｜2026-12-28",
