@@ -1,5 +1,17 @@
 [
   {
+    "id": "asia-close-2026-12-30",
+    "type": "asia-close",
+    "title": "亞洲收盤報｜台股收復三萬九，韓國記憶體回落｜2026-12-30",
+    "date": "2026-12-30",
+    "summary": "台積電帶動台股由跌轉升，日經收復六萬一千點，韓國記憶體權值股回落。港股航運及汽車受到關注，陸股大型股領先。美元接近22個月高位，市場等待聯準會紀要及中國官方PMI。",
+    "file": "reports/asia-close/2026-12-30.html",
+    "updated": "2026-12-30T16:35:17+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "morning-2026-12-30",
     "type": "morning",
     "title": "全球晨報｜AI晶片競爭、國會聽證與美元壓力｜2026-12-30",
