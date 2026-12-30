@@ -1,5 +1,17 @@
 [
   {
+    "id": "morning-2026-12-30",
+    "type": "morning",
+    "title": "全球晨報｜AI晶片競爭、國會聽證與美元壓力｜2026-12-30",
+    "date": "2026-12-30",
+    "summary": "美股科技與晶片股再跌，Google自製晶片競爭及美國AI聽證成新焦點；台日韓股前日反彈，美元與美債殖利率上升，油金回落。",
+    "file": "reports/morning/2026-12-30.html",
+    "updated": "2026-12-30T09:14:22+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "asia-close-2026-12-29",
     "type": "asia-close",
     "title": "亞洲收盤報｜台日韓科技股反彈，港股午後收窄漲幅｜2026-12-29",
