@@ -1,5 +1,17 @@
 [
   {
+    "id": "morning-2026-12-31",
+    "type": "morning",
+    "title": "全球晨報｜聯準會紀錄、美股續跌與亞洲分化｜2026-12-31",
+    "date": "2026-12-31",
+    "summary": "聯準會紀錄維持通膨與升息關注，美股連跌三日；亞洲台日港陸上漲、韓股回落，原油因美國庫存增加而下跌。",
+    "file": "reports/morning/2026-12-31.html",
+    "updated": "2026-12-31T09:05:57+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "asia-close-2026-12-30",
     "type": "asia-close",
     "title": "亞洲收盤報｜台股收復三萬九，韓國記憶體回落｜2026-12-30",
