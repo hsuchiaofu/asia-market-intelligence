@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-30T10:31:05+08:00",
+  "updated_at": "2026-12-31T09:57:32+08:00",
   "source_reports": [
-    "morning-2026-12-30",
-    "asia-close-2026-12-29"
+    "morning-2026-12-31",
+    "asia-close-2026-12-30"
   ],
   "global_macro": {
-    "headline": "美元利率雙壓",
-    "summary": "美元與美債殖利率同步走高，油價回落；Fed紀要前，AI長週期投資仍受資金成本牽制。"
+    "headline": "Fed通膨警戒",
+    "summary": "Fed紀錄提示能源與AI建設通膨風險；美債殖利率略降、美元仍高，科技估值續看獲利驗證。"
   },
   "asia_markets": {
-    "headline": "亞股反彈待驗",
-    "summary": "昨日台灣電子與日本設備領漲，韓國記憶體回升；隔夜美股晶片轉弱，今日延續性待驗。"
+    "headline": "亞股強弱分化",
+    "summary": "昨日台股由台積電撐盤，日股收高、韓國記憶體轉弱；中港指數收漲，日韓今日休市。"
   },
   "ai_semiconductor": {
-    "headline": "算力競爭升溫",
-    "summary": "雲端客戶更積極比較Google TPU、AMD與NVIDIA；產量預期尚非訂單，供應鏈仍看認證與交付。"
+    "headline": "AI資安受注目",
+    "summary": "Gemini測試程式碼事件帶動資安議題；晶片供應鏈仍分化，GPU、HBM與ASIC訂單交付待驗。"
   },
   "fund_flow": {
-    "headline": "台韓資金分歧",
-    "summary": "昨日台灣外資及陸資買超224.44億元，韓國外資與機構仍賣超；同波反彈資金來源不同。"
+    "headline": "指數資金背離",
+    "summary": "昨日台股上漲，外資及陸資仍賣超164.41億元；韓國外資與機構亦賣超，年末反彈買盤廣度待驗。"
   }
 }
