@@ -1,5 +1,17 @@
 [
   {
+    "id": "morning-2027-01-01",
+    "type": "morning",
+    "title": "全球晨報｜油價跳升、關稅新制與美股年末連跌｜2027-01-01",
+    "date": "2027-01-01",
+    "summary": "油價因伊朗風險急升，美債殖利率與美元走高，美股年末連跌；美國精煉銅及加拿大汽車關稅改變供應鏈成本，亞洲市場元旦休市。",
+    "file": "reports/morning/2027-01-01.html",
+    "updated": "2027-01-01T08:47:36+08:00",
+    "status": "published",
+    "featured": false,
+    "wordFile": ""
+  },
+  {
     "id": "asia-close-2026-12-31",
     "type": "asia-close",
     "title": "亞洲收盤報｜台股封關回落，陸股資安與港股礦業走強｜2026-12-31",
